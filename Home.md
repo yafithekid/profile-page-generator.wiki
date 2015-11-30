@@ -1,10 +1,11 @@
 # Tugas DSL IF4150
 
 Kelompok 11 Kelas 02
-1. Muhammad Yafi 	        13512014
-2. Muhammad Reza Irvanda 	13512042
-3. Muntaha Ilmi 	        13512048
-4. Khaidzir Muhammad Shahih 	13512068
+
+1. 13512014 Muhammad Yafi 	        
+2. 13512042 Muhammad Reza Irvanda 	
+3. 13512048 Muntaha Ilmi 	        
+4. 13512068 Khaidzir Muhammad Shahih 	
 
 
 Profile Page Generator
