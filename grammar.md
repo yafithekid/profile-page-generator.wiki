@@ -12,7 +12,6 @@ Based on [https://www.cs.rochester.edu/~nelson/courses/csc_173/grammars/cfg.html
 <url> --> http(?s)://<string>
 <event> --> {imageurl: <url>, title: <string>, subtitle: <string>, description: <string>, start: <date> (?,end:<date>)}
 <experience> --> {title: <string>, events: [<event*>]}
-coba
 ```
 
 
